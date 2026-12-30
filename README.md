@@ -1,282 +1,181 @@
-<div align="center">
-
-# 🧠 DataSage AI
-
-### Self-Verifying Autonomous Data Intelligence Platform
-
-**Transforming Raw Data into Reliable, Explainable and Actionable Insights.**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/Agentic_AI-8A2BE2?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![Status](https://img.shields.io/badge/Status-Planning-yellow?style=flat-square)
-![Project](https://img.shields.io/badge/Project-Mini_Project-blue?style=flat-square)
-![Domain](https://img.shields.io/badge/Domain-AI_%26_Data_Science-success?style=flat-square)
-![Development](https://img.shields.io/badge/Development-Individual-purple?style=flat-square)
-
-</div>
-
----
-
-## 📌 Project Title
-
-**DataSage AI – A Self-Verifying Autonomous Data Analysis and Decision Support System Using Agentic AI**
-
----
-
-## 📖 Project Overview
-
-DataSage AI is a proposed intelligent data analytics platform designed to automate data analysis, visualization and decision support using Agentic AI, Machine Learning and statistical techniques.
-
-The system aims to enable users to interact with structured datasets through natural language, discover hidden patterns, identify anomalies and generate meaningful insights without requiring extensive programming knowledge.
-
-Its primary innovation is an independent computational verification mechanism that validates AI-generated numerical results, detects inconsistencies and attempts automatic corrections before presenting the final output.
-
----
-
-## 🎯 Problem Statement
-
-The increasing volume of structured data has created a growing demand for intelligent analytical systems capable of extracting meaningful and reliable insights with minimal human intervention.
-
-Traditional data analysis requires technical expertise, manual preprocessing, statistical knowledge and significant time investment. Furthermore, existing generative AI-based analytical assistants can produce inaccurate numerical results, misleading interpretations and unsupported conclusions due to AI hallucinations.
-
-The proposed project aims to develop a self-verifying autonomous data analysis system using Agentic AI, Machine Learning and statistical techniques. The system will enable users to upload datasets, interact through natural language, detect data quality issues, identify anomalies, generate interactive visualizations and obtain evidence-backed analytical insights.
-
-An integrated verification mechanism will independently validate numerical results, identify inconsistencies and attempt automatic correction before presenting the final response, improving transparency and reliability in data-driven decision-making.
-
----
-
-## 🎯 Project Objectives
-
-- 🔹 Automate exploratory data analysis and preprocessing.
-- 🔹 Enable natural language interaction with structured datasets.
-- 🔹 Detect missing values, duplicates and data inconsistencies.
-- 🔹 Identify hidden patterns, correlations and anomalies.
-- 🔹 Reduce numerical hallucinations in AI-generated responses.
-- 🔹 Develop an independent computational verification engine.
-- 🔹 Generate interactive dashboards and analytical reports.
-- 🔹 Improve transparency and explainability in AI-based analytics.
-- 🔹 Support privacy-conscious local data processing.
-
----
-
-## 🚀 Proposed Key Features
-
-| Feature | Description |
-|---------|-------------|
-| 📂 Smart Data Upload | Support for CSV and Excel datasets |
-| 🧹 Intelligent Data Cleaning | Identification of missing and inconsistent values |
-| 💬 Chat With Data | Natural language interaction with datasets |
-| 📊 Automated EDA | Exploratory data analysis and statistical summaries |
-| 📈 Smart Visualization | Interactive and automatically generated charts |
-| 🔍 Anomaly Detection | Identification of unusual patterns and outliers |
-| 🛡️ Verification Engine | Independent validation of numerical results |
-| 🔄 Self-Correction | Automatic correction attempts for detected inconsistencies |
-| 🧠 Explainable AI | Transparent explanations of analytical results |
-| 📑 Report Generation | Downloadable analytical PDF reports |
-| 🔐 Local Processing | Privacy-conscious offline data analysis |
-| ⚠️ Uncertainty Handling | Flagging unresolved discrepancies for human review |
-
----
-
 ## ⚙️ Technology Stack
 
-### 💻 Programming and Development
+<div align="center">
 
-| Category | Technology |
-|----------|------------|
-| Programming Language | Python |
-| Development Environment | VS Code, Jupyter Notebook |
-| Version Control | Git, GitHub |
+![Python](https://img.shields.io/badge/Python-3.12.10-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0.3.27-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-0.6.7-6C47FF?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-0.11.10-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen2.5-3B-615CED?style=for-the-badge)
 
-### 🤖 Artificial Intelligence and Machine Learning
+![Pandas](https://img.shields.io/badge/Pandas-2.3.2-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-2.2.6-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-1.7.1-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-1.15.3-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 
-| Category | Technology |
-|----------|------------|
-| Artificial Intelligence | Agentic AI, Generative AI |
-| Large Language Model | Qwen2.5 |
-| Local LLM Runtime | Ollama |
-| Agent Orchestration | LangGraph |
-| LLM Framework | LangChain |
-| Machine Learning | Scikit-learn |
-| Anomaly Detection | Isolation Forest |
+![Streamlit](https://img.shields.io/badge/Streamlit-1.49.1-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-6.3.0-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-1.3.2-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-28.x-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### 📊 Data Science and Analytics
+</div>
 
-| Category | Technology |
-|----------|------------|
-| Data Processing | Pandas, NumPy |
-| Statistical Analysis | SciPy |
-| Database | DuckDB |
-| Query Language | SQL |
-| Data Validation | Pydantic |
-| Verification Engine | Python, SQL, Statistical Functions |
-
-### 🌐 Interface and Deployment
-
-| Category | Technology |
-|----------|------------|
-| User Interface | Streamlit |
-| Data Visualization | Plotly, Matplotlib, Seaborn |
-| Report Generation | ReportLab |
-| Testing | Pytest |
-| Containerization | Docker |
+> 📌 The following technologies and versions represent the proposed development environment. Final dependencies will be confirmed during implementation and testing.
 
 ---
 
-## 🏗️ Proposed System Architecture
+### 💻 01. Programming & Development Environment
 
-```mermaid
-flowchart TD
-    A[User] --> B[Dataset Upload]
-    B --> C[Data Quality Analysis]
-    C --> D[Data Preprocessing]
-    D --> E[AI Analysis Agent]
-    E --> F[Statistical Analysis]
-    E --> G[Machine Learning]
-    E --> H[Natural Language Queries]
-    F --> I[Verification Engine]
-    G --> I
-    H --> I
-    I --> J{Validation Successful?}
-    J -->|Yes| K[Verified Insights]
-    J -->|No| L[Self-Correction Agent]
-    L --> M{Revalidation Successful?}
-    M -->|Yes| K
-    M -->|No| N[Human Review Required]
-    K --> O[Interactive Dashboard]
-    O --> P[Downloadable Report]
-```
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🐍 Python | `3.12.10` | Core programming language |
+| 🖥️ Visual Studio Code | `1.103.x` | Integrated development environment |
+| 📓 Jupyter Notebook | `7.4.5` | Data exploration and experimentation |
+| 🌿 Git | `2.50.x` | Distributed version control |
+| 🐙 GitHub | Cloud | Repository management and documentation |
 
 ---
 
-## 🛡️ Core Innovation — Self-Verification Engine
+### 🤖 02. Artificial Intelligence & Generative AI
 
-DataSage AI will incorporate an independent computational verification mechanism to evaluate the reliability of AI-generated numerical answers.
-
-The verification process will involve the following steps.
-
-1. Receive a natural language query.
-2. Generate an initial analytical response.
-3. Independently calculate the numerical result using Python or SQL.
-4. Compare the generated response with the computed result.
-5. Identify numerical discrepancies.
-6. Attempt automatic correction.
-7. Present the verified calculation or flag unresolved inconsistencies.
-
-### Illustrative Example
-
-**User Query**
-
-> What is the total revenue generated during the last quarter?
-
-| Processing Stage | Illustrative Result |
-|------------------|---------------------|
-| 🤖 AI-Generated Answer | ₹12,50,000 |
-| 🧮 Independent Calculation | ₹11,85,000 |
-| ❌ Verification Status | Mismatch Detected |
-| 🔄 Corrected Answer | ₹11,85,000 |
-| ✅ Final Status | Numerically Verified |
-
-> This example illustrates the proposed functionality. Actual performance will be determined through experimental evaluation.
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🧠 Qwen2.5 | `3B` | Natural language understanding and generation |
+| 🦙 Ollama | `0.11.10` | Local large language model execution |
+| 🔗 LangChain | `0.3.27` | LLM integration and tool interaction |
+| 🕸️ LangGraph | `0.6.7` | Agent orchestration and workflow management |
+| 🦾 Agentic AI | Architecture | Autonomous analytical task execution |
+| ✨ Generative AI | Methodology | Natural language explanations and insights |
 
 ---
 
-## 📊 Evaluation Metrics
+### 🧬 03. Machine Learning & Predictive Intelligence
 
-The proposed system will be evaluated against a standard LLM-based analytical assistant.
-
-| Metric | Purpose |
-|--------|---------|
-| 🎯 Numerical Accuracy | Measure correctness of generated answers |
-| 🛡️ Error Detection Rate | Evaluate identification of incorrect results |
-| 🔄 Correction Success Rate | Measure successful automatic corrections |
-| 📉 Hallucination Rate | Measure unsupported numerical claims |
-| ⚡ Response Latency | Evaluate processing speed |
-| 💾 Memory Consumption | Measure computational resource usage |
-| 💰 Inference Cost | Evaluate operational efficiency |
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🤖 Scikit-learn | `1.7.1` | Machine learning and preprocessing |
+| 🌲 Isolation Forest | `sklearn 1.7.1` | Anomaly and outlier detection |
+| 🎯 K-Means Clustering | `sklearn 1.7.1` | Data segmentation and pattern discovery |
+| 📈 Linear Regression | `sklearn 1.7.1` | Predictive trend analysis |
+| 🌳 Random Forest | `sklearn 1.7.1` | Classification and regression |
 
 ---
 
-## 🧪 Proposed Datasets
+### 📊 04. Data Science & Statistical Analysis
 
-- UCI Online Retail Dataset
-- UCI Bank Marketing Dataset
-- Public sales and business analytics datasets
-- Manually verified analytical question-answer pairs
-
----
-
-## 🗺️ Project Roadmap
-
-- [x] Project Idea Finalization
-- [x] Problem Statement Definition
-- [x] Technology Stack Selection
-- [ ] Literature Review
-- [ ] Dataset Collection
-- [ ] System Architecture Design
-- [ ] Baseline Model Development
-- [ ] Data Preprocessing Module
-- [ ] Automated Data Analysis
-- [ ] AI Agent Integration
-- [ ] Verification Engine Development
-- [ ] Self-Correction Mechanism
-- [ ] Interactive Dashboard Development
-- [ ] Performance Evaluation
-- [ ] Testing and Deployment
-- [ ] Final Documentation
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🐼 Pandas | `2.3.2` | Data manipulation and preprocessing |
+| 🔢 NumPy | `2.2.6` | Numerical and mathematical computations |
+| 🧮 SciPy | `1.15.3` | Statistical and scientific analysis |
+| 📗 OpenPyXL | `3.1.5` | Excel file processing |
+| 📐 Statistical Methods | Methodology | Correlation, distribution and hypothesis testing |
 
 ---
 
-## 🔮 Future Scope
+### 🗄️ 05. Database & Data Management
 
-- 📈 Predictive analytics and forecasting
-- 🌍 Multilingual data interaction
-- 🎙️ Voice-based analytical queries
-- 🗄️ Real-time database integration
-- 🔬 Advanced what-if scenario simulation
-- ☁️ Cloud-based deployment
-- 🤝 Multi-agent collaborative analysis
-
----
-
-## 🎓 Academic Information
-
-| Attribute | Details |
-|-----------|---------|
-| 👨‍💻 Developer | Sagar Kailas Jadhav |
-| 🏫 University | Sanjivani University, Kopargaon |
-| 🏛️ School | School of Engineering and Technology |
-| 📚 Department | Artificial Intelligence and Data Science |
-| 🎓 Degree | Bachelor of Technology |
-| 📖 Subject | Mini Project |
-| 📅 Academic Year | 2026–2027 |
-| 👤 Project Type | Individual |
-| 🤖 Domain | Artificial Intelligence and Data Science |
-| 🚧 Current Status | Planning and Research |
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🦆 DuckDB | `1.3.2` | High-performance analytical database |
+| 🗃️ SQL | DuckDB SQL | Structured data querying and aggregation |
+| 📄 CSV | File Format | Structured dataset input |
+| 📑 XLSX | File Format | Spreadsheet data processing |
+| 📦 JSON | File Format | Structured AI responses and data exchange |
 
 ---
 
-## 👨‍💻 Author
+### 🛡️ 06. Verification & Reliability Engine
 
-### Sagar Kailas Jadhav
-
-B.Tech – Artificial Intelligence and Data Science  
-Sanjivani University, Kopargaon, Maharashtra, India
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-jadhav-03b364266)
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| ✅ Pydantic | `2.11.7` | Data validation and schema enforcement |
+| 🧮 NumPy | `2.2.6` | Independent numerical verification |
+| 🔍 DuckDB SQL | `1.3.2` | Cross-validation of analytical results |
+| 📊 SciPy | `1.15.3` | Statistical consistency checking |
+| 🔄 LangGraph | `0.6.7` | Controlled self-correction workflows |
+| ⚠️ Custom Verification Engine | Planned | Detection of numerical inconsistencies |
 
 ---
+
+### 🎨 07. Frontend & Data Visualization
+
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🎈 Streamlit | `1.49.1` | Interactive web application |
+| 📈 Plotly | `6.3.0` | Dynamic charts and dashboards |
+| 📉 Matplotlib | `3.10.5` | Statistical plotting |
+| 🎨 Seaborn | `0.13.2` | Advanced statistical visualization |
+| 🌐 HTML5 | Standard | Custom interface components |
+| 🎭 CSS | Standard | User interface customization |
+
+---
+
+### 📑 08. Reporting & Documentation
+
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 📕 ReportLab | `4.4.3` | Automated PDF report generation |
+| 📝 Markdown | GFM | GitHub documentation |
+| 🔀 Mermaid | GitHub Renderer | System architecture and workflow diagrams |
+| 📗 OpenPyXL | `3.1.5` | Excel report generation |
+
+---
+
+### 🧪 09. Testing & Quality Assurance
+
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🧪 Pytest | `8.4.1` | Automated unit and integration testing |
+| ✅ Pydantic | `2.11.7` | Input and output validation |
+| 📏 Scikit-learn Metrics | `1.7.1` | Machine learning performance evaluation |
+| 🩺 Python Logging | `3.12.10` | Error tracking and debugging |
+| ⏱️ Python Time | `3.12.10` | Execution time and latency measurement |
+
+---
+
+### 🚀 10. Deployment & DevOps
+
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| 🐳 Docker Engine | `28.x` | Application containerization |
+| 📦 Docker Compose | `2.x` | Multi-service application management |
+| 🌿 Git | `2.50.x` | Source code version control |
+| 🐙 GitHub | Cloud | Repository hosting and project management |
+| ⚡ GitHub Actions | Cloud | Automated testing and CI/CD |
+| 🐍 Python venv | `3.12.10` | Isolated development environment |
+
+---
+
+### 🖥️ 11. Target Hardware & System Requirements
+
+| Component | Target Specification |
+|:---|:---|
+| 💻 Operating System | Windows 11 / Linux |
+| ⚙️ Processor | Intel Core i5 or equivalent |
+| 🧠 RAM | 16 GB |
+| 💾 Available Storage | 15 GB |
+| 🎮 Graphics | Integrated Graphics |
+| 🚀 Dedicated GPU | Optional |
+| 🌐 Internet | Initial setup and model downloads |
+| 🔒 Processing Mode | Local / Offline |
+
+---
+
+### 🏷️ Core Technology Domains
 
 <div align="center">
 
-### 🧠 DataSage AI
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-8B5CF6?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-EC4899?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F97316?style=for-the-badge)
+![Data Science](https://img.shields.io/badge/Data_Science-2563EB?style=for-the-badge)
 
-**Ask. Analyse. Verify. Decide.**
-
-*Building trustworthy AI for data-driven decisions.*
+![NLP](https://img.shields.io/badge/NLP-059669?style=for-the-badge)
+![Explainable AI](https://img.shields.io/badge/Explainable_AI-0891B2?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-DC2626?style=for-the-badge)
+![Responsible AI](https://img.shields.io/badge/Responsible_AI-7C3AED?style=for-the-badge)
 
 </div>
+
+---
