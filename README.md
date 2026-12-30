@@ -42,7 +42,7 @@ The proposed system integrates Agentic AI, machine learning, statistical analysi
 
 ---
 
-## Project Details
+## Project Detail
 
 | Attribute | Details |
 |-----------|---------|
