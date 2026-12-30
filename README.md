@@ -157,31 +157,78 @@ These agents represent logical workflow components and may share a single local 
 
 ---
 
-## ⚙️ Technology Stack
+## 5. Technology Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.12.10-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-0.3.27-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0.6.7-6C47FF?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-0.11.10-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Qwen](https://img.shields.io/badge/Qwen2.5-3B-615CED?style=for-the-badge)
-
-![Pandas](https://img.shields.io/badge/Pandas-2.3.2-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-2.2.6-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-1.7.1-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-1.15.3-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-
-![Streamlit](https://img.shields.io/badge/Streamlit-1.49.1-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-6.3.0-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-1.3.2-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-28.x-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="45" height="45" alt="Scikit-learn"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="45" height="45" alt="Matplotlib"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="45" height="45" alt="Streamlit"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" height="45" alt="Docker"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
 
 </div>
 
-> [!NOTE]
-> The following technologies and versions represent the proposed development environment. Final dependencies will be confirmed through compatibility testing during implementation.
+<br>
 
+### 5.1 Programming and Artificial Intelligence
+
+| Technology | Proposed Version | Purpose |
+|:---|:---:|:---|
+| Python | 3.12 | Core application development |
+| Qwen2.5 | 3B | Natural language understanding |
+| Ollama | 0.11.10 | Local LLM execution |
+| LangGraph | 0.6.7 | AI agent orchestration |
+| LangChain | 0.3.27 | Language model integration |
+
+### 5.2 Data Science and Machine Learning
+
+| Technology | Proposed Version | Purpose |
+|:---|:---:|:---|
+| Pandas | 2.3.2 | Data preprocessing and manipulation |
+| NumPy | 2.2.6 | Numerical computation |
+| Scikit-learn | 1.7.1 | Machine learning and anomaly detection |
+| SciPy | 1.15.3 | Statistical analysis |
+
+### 5.3 Database and Verification
+
+| Technology | Proposed Version | Purpose |
+|:---|:---:|:---|
+| DuckDB | 1.3.2 | Analytical database management |
+| SQL | DuckDB SQL | Independent numerical computation |
+| Pydantic | 2.11.7 | Data validation and schema enforcement |
+
+### 5.4 User Interface and Visualization
+
+| Technology | Proposed Version | Purpose |
+|:---|:---:|:---|
+| Streamlit | 1.49.1 | Web application interface |
+| Plotly | 6.3.0 | Interactive data visualization |
+| Matplotlib | 3.10.5 | Statistical visualization |
+| ReportLab | 4.4.3 | PDF report generation |
+
+### 5.5 Development and Deployment
+
+| Technology | Proposed Version | Purpose |
+|:---|:---:|:---|
+| Git | 2.50.x | Version control |
+| GitHub | — | Source code and documentation management |
+| Pytest | 8.4.1 | Software testing |
+| Docker Engine | 28.x | Application containerization |
+
+> The listed versions are proposed development dependencies and will be finalized after compatibility testing.
 ### 💻 01. Programming & Development Environment
 
 | Technology | Version | Purpose |
